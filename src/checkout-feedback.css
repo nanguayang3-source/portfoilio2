@@ -1,0 +1,64 @@
+.self-checkout .checkout-steps { margin-top: 20px; }
+.self-checkout .selection-grid { align-items: start; gap: 14px; }
+.self-checkout .plan-option { padding-block: 10px; }
+.self-checkout .plan-option .plan-name { min-height: 19px; color: var(--muted); font-size: 11px; font-weight: 650; }
+.self-checkout .plan-option > span { gap: 3px; }
+.booking-adjustment {
+  margin-block: 12px;
+  padding: 8px 11px;
+  border-left: 3px solid #b0b49c;
+  color: var(--olive-deep);
+  background: var(--olive-light);
+  font-size: 13px;
+}
+.booking-static-option {
+  display: flex;
+  min-height: 42px;
+  align-items: baseline;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1px 7px;
+  padding: 9px 11px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--paper);
+  font-size: 14px;
+}
+.booking-static-option small { color: var(--muted); font-size: 11px; }
+.self-checkout .quantity-control output { min-width: 67px; padding-inline: 6px; }
+.self-checkout .field > .field-hint { margin-top: 0; font-weight: 500; }
+.coin-quote {
+  display: grid;
+  gap: 7px;
+  margin: 0 0 14px;
+  padding: 10px 12px;
+  color: #454a36;
+  background: #f0f0e7;
+  border: 1px solid #e4e6d7;
+  border-radius: 6px;
+  font-size: 13px;
+}
+.coin-quote > div { display: flex; justify-content: space-between; gap: 10px; }
+.coin-quote > div > strong { text-align: right; }
+.payment-panel .wallet-shortfall {
+  width: fit-content;
+  margin: 10px auto;
+  padding: 8px 12px;
+  border-radius: 6px;
+  color: #7b4129;
+  background: #f6e9dc;
+  font-weight: 750;
+}
+.self-checkout button:disabled { cursor: default; }
+.payment-actions {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px 17px;
+  margin-top: 14px;
+}
+.self-checkout .payment-actions button:disabled { cursor: default; }
+@media (max-width: 500px) {
+  .self-checkout .selection-grid { grid-template-columns: minmax(0, 1fr); }
+}
