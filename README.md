@@ -35,4 +35,4 @@ npm run build:offline
 - `src/catalog.ts` 定义俱乐部、陪玩档案及既有服务。`src/demand-catalog.ts` 管理三级需求、可售组合、人数、规则与套餐报价。
 - `src/commerce.ts` 定义计价、灰域币换算和充值档位。1 元对应 10 灰域币。
 - 已支付订单、钱包流水、个人资料和收藏保存在当前浏览器。待支付草稿保存在当前会话。充值与支付均为本地预览流程，实付金额为 ¥0。
-- GitHub 版的游戏场景与头像使用占位图。原素材来源及公开分发状态见 [图片素材记录](photo-credits.md)。
+- Pages 工作流检查待授权原图是否齐备。暂缓上传的原图路径见 [待上传素材清单](pages-required-media.txt)，授权状态见 [图片素材记录](photo-credits.md)。
